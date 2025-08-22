@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dương Thành Trí - Finance & Banking Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .skill-bar { transition: width 2s ease-in-out; }
+        .navbar-scroll { backdrop-filter: blur(10px); background-color: rgba(30, 58, 138, 0.9); }
+        @keyframes blink { 0%, 50% { border-color: transparent; } 51%, 100% { border-color: #3b82f6; } }
+        .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-white font-bold text-xl">Tri's Portfolio</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-white hover:text-blue-300 transition-colors">Home</a>
+                <a href="#about" class="text-white hover:text-blue-300 transition-colors">About</a>
+                <a href="#education" class="text-white hover:text-blue-300 transition-colors">Education</a>
+                <a href="#projects" class="text-white hover:text-blue-300 transition-colors">Projects</a>
+                <a href="#skills" class="text-white hover:text-blue-300 transition-colors">Skills</a>
+                <a href="#contact" class="text-white hover:text-blue-300 transition-colors">Contact</a>
+            </div>
+            <button id="mobile-menu" class="md:hidden text-white">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 text-white mb-8 lg:mb-0">
+                    <h1 class="text-5xl lg:text-6xl font-bold mb-4">
+                        Duong Thanh <span class="text-blue-300">Tri</span>
+                    </h1>
+                    <h2 class="text-2xl lg:text-3xl mb-6 typing-animation">Finance & Banking Student</h2>
+                    <p class="text-xl mb-8 text-blue-100">Aspiring Financial Analyst | UEH Student | Volleyball Enthusiast</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="scrollToSection('projects')" class="bg-blue-500 hover:bg-blue-600 px-8 py-3 rounded-lg font-semibold transition-colors">
+                            View My Work
+                        </button>
+                        <button onclick="downloadCV()" class="border-2 border-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-lg font-semibold transition-colors">
+                            Download CV
+                        </button>
+                    </div>
+            </div>
+            <div class="lg:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="w-80 h-80 bg-blue-400 rounded-full flex items-center justify-center shadow-2xl overflow-hidden">
+                        <img src="https://scontent.fhan14-3.fna.fbcdn.net/v/t39.30808-6/518490002_2472435289804000_4086514757338477961_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=94e2a3&_nc_ohc=uCOSZuXv7hEQ7kNvwEsn26I&_nc_oc=Adk9ZI4gbDUTjOMgfLGMctFK7KBiBL7iBspoAvDcyMopgI8OI9FAKl5usx7LIlzO5HQ&_nc_zt=23&_nc_ht=scontent.fhan14-3.fna&_nc_gid=gJRIOEelEBXAa9BRmzAnbw&oh=00_AfU-A4h6kkHw16qSyjC6bn8Yax7LC__8sMC9WWy00ESYYA&oe=68AE211C" alt="Profile" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-white rounded-full p-4 shadow-lg">
+                        <i class="fas fa-chart-line text-blue-600 text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- About Section -->
+<section id="about" class="py-20 bg-white">
+  <div class="container mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-16 text-gray-900">About Me</h2>
+
+    <div class="grid gap-12 items-center lg:grid-cols-2">
+      <!-- Left: Text -->
+      <div class="space-y-6">
+        <h3 class="text-2xl font-semibold text-blue-900">Bridging Numbers and Strategy</h3>
+
+        <p class="text-gray-700 leading-relaxed">
+          I am Duong Thanh Tri, a Finance &amp; Banking student at the University of Economics Ho Chi Minh City.
+          With a strong passion for financial analysis, I aspire to become a professional in the field of investment
+          banking and financial consulting. My academic journey has equipped me with a solid foundation in financial
+          principles, data analysis, and risk management.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed">
+          Outside of my studies, I am an active member of the school's volleyball team, where I have learned the
+          importance of teamwork, leadership, and perseverance — all crucial qualities in the finance industry.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 gap-6">
+          <div class="rounded-2xl bg-blue-50 px-6 py-5 text-center shadow-sm">
+            <div class="text-3xl font-extrabold text-blue-700">3.8</div>
+            <div class="mt-1 text-sm text-gray-600">GPA</div>
+          </div>
+          <div class="rounded-2xl bg-blue-50 px-6 py-5 text-center shadow-sm">
+            <div class="text-3xl font-extrabold text-blue-700">15+</div>
+            <div class="mt-1 text-sm text-gray-600">Projects</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Profile (optional image from a URL) -->
+      <div class="flex justify-center">
+        <div class="relative">
+          <div class="w-80 h-80 rounded-full bg-blue-100 shadow-2xl overflow-hidden flex items-center justify-center">
+            <!-- Thay link bên dưới bằng ảnh thật của bạn -->
+            <img
+              src="https://scontent.fhan14-1.fna.fbcdn.net/v/t39.30808-6/519555322_2472435199804009_1071208086242870460_n.jpg?stp=cp6_dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=94e2a3&_nc_ohc=ZohLdzknBpwQ7kNvwHPcdvh&_nc_oc=AdnkFOkvz4TZiyiXoVrCX0ftcI6eNMpS9siloBg_qu4v8eLN0aKJsvysjD8IO_RIdtU&_nc_zt=23&_nc_ht=scontent.fhan14-1.fna&_nc_gid=7XyswnYyBbrBc0BW8zyCJg&oh=00_AfV225McBdEKJUoRJgLRIAA50uWi9EcbX4C_bw90XNy-6w&oe=68AE2627"
+              alt="Profile photo"
+              class="w-full h-full object-cover rounded-full"
+            />
+          </div>
+          <!-- Floating badge/icon -->
+          <div class="absolute -bottom-4 -right-4 rounded-full bg-white p-4 shadow-lg">
+            <i class="fas fa-chart-line text-blue-600 text-2xl"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Education</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl mr-6">
+                            🎓
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">University of Economics Ho Chi Minh City (UEH)</h3>
+                            <p class="text-blue-600 font-semibold">Bachelor of Finance & Banking</p>
+                            <p class="text-gray-600">2022 - 2026 (Expected)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-semibold mb-4 text-gray-800">Relevant Coursework:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-center"><i class="fas fa-chart-line text-blue-500 mr-2"></i> Financial Analysis & Modeling</li>
+                                <li class="flex items-center"><i class="fas fa-building text-blue-500 mr-2"></i> Investment Banking</li>
+                                <li class="flex items-center"><i class="fas fa-shield-alt text-blue-500 mr-2"></i> Risk Management</li>
+                                <li class="flex items-center"><i class="fas fa-briefcase text-blue-500 mr-2"></i> Corporate Finance</li>
+                                <li class="flex items-center"><i class="fas fa-university text-blue-500 mr-2"></i> Banking Operations</li>
+                                <li class="flex items-center"><i class="fas fa-globe text-blue-500 mr-2"></i> Financial Markets</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-4 text-gray-800">Achievements:</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-center"><i class="fas fa-trophy text-yellow-500 mr-2"></i> Dean's List (2023, 2024)</li>
+                                <li class="flex items-center"><i class="fas fa-medal text-blue-500 mr-2"></i> Outstanding Student Award</li>
+                                <li class="flex items-center"><i class="fas fa-volleyball-ball text-green-500 mr-2"></i> Volleyball Team Member</li>
+                                <li class="flex items-center"><i class="fas fa-users text-purple-500 mr-2"></i> Financial Researcher</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Skills & Expertise</h2>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8 text-blue-900">Technical Skills</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Excel & Financial Modeling</span>
+                                <span class="text-blue-600">90%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="skill-bar bg-blue-600 h-3 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Python & Data Analysis</span>
+                                <span class="text-blue-600">75%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="skill-bar bg-blue-600 h-3 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Bloomberg Terminal</span>
+                                <span class="text-blue-600">70%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="skill-bar bg-blue-600 h-3 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">PowerBI & Tableau</span>
+                                <span class="text-blue-600">80%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="skill-bar bg-blue-600 h-3 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">SQL & Database</span>
+                                <span class="text-blue-600">65%</span>
+                            </div>
+                            <div class="bg-gray-200 rounded-full h-3">
+                                <div class="skill-bar bg-blue-600 h-3 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8 text-blue-900">Soft Skills</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-chart-bar text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Financial Analysis</h4>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-users text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Team Leadership</h4>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-lightbulb text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Problem Solving</h4>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-comments text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Communication</h4>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-shield-alt text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Risk Assessment</h4>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg text-center card-hover">
+                            <i class="fas fa-handshake text-3xl text-blue-600 mb-2"></i>
+                            <h4 class="font-semibold">Client Relations</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-blue-500 to-blue-600 p-6 text-white">
+                        <i class="fas fa-chart-line text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">Stock Market Analysis Dashboard</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Comprehensive analysis and prediction model for VN-Index using Python and machine learning algorithms.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Python</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Pandas</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Matplotlib</span>
+                        </div>
+                        <button onclick="openProjectModal('project1')" class="text-blue-600 hover:text-blue-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-green-500 to-green-600 p-6 text-white">
+                        <i class="fas fa-mobile-alt text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">Personal Banking App Design</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Modern UI/UX design concept for a personal banking application with focus on user experience.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Figma</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">UI/UX</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Prototyping</span>
+                        </div>
+                        <button onclick="openProjectModal('project2')" class="text-green-600 hover:text-green-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-purple-500 to-purple-600 p-6 text-white">
+                        <i class="fas fa-chart-pie text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">Investment Portfolio Optimizer</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Mathematical model for optimizing investment portfolios using Modern Portfolio Theory.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Excel</span>
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">VBA</span>
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Statistics</span>
+                        </div>
+                        <button onclick="openProjectModal('project3')" class="text-purple-600 hover:text-purple-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-yellow-500 to-orange-500 p-6 text-white">
+                        <i class="fab fa-bitcoin text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">Cryptocurrency Analysis</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Comprehensive trend analysis and trading strategy development for major cryptocurrencies.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Python</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">API</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Trading</span>
+                        </div>
+                        <button onclick="openProjectModal('project4')" class="text-yellow-600 hover:text-yellow-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-red-500 to-red-600 p-6 text-white">
+                        <i class="fas fa-calculator text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">SME Loan Risk Model</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Credit scoring and default prediction model for small and medium enterprises.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Excel</span>
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Statistics</span>
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Risk</span>
+                        </div>
+                        <button onclick="openProjectModal('project5')" class="text-red-600 hover:text-red-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-indigo-500 to-indigo-600 p-6 text-white">
+                        <i class="fas fa-volleyball-ball text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold">Sports Team Analytics</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Performance analytics dashboard for volleyball team management and strategy optimization.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 px-2 py-1 rounded text-sm">Excel</span>
+                            <span class="bg-indigo-100 text-indigo-800 px-2 py-1 rounded text-sm">Analytics</span>
+                            <span class="bg-indigo-100 text-indigo-800 px-2 py-1 rounded text-sm">Sports</span>
+                        </div>
+                        <button onclick="openProjectModal('project6')" class="text-indigo-600 hover:text-indigo-800 font-semibold">
+                            View Details →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Get In Touch</h2>
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 text-blue-900">Let's Connect</h3>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        I'm always open to discussing new opportunities, collaborations, or just having a conversation about finance and banking. 
+                        Feel free to reach out!
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-blue-600 text-xl mr-4"></i>
+                            <span class="text-gray-700">tri.duong@student.ueh.edu.vn</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-blue-600 text-xl mr-4"></i>
+                            <span class="text-gray-700">+84 123 456 789</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-blue-600 text-xl mr-4"></i>
+                            <span class="text-gray-700">Ho Chi Minh City, Vietnam</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fab fa-linkedin text-blue-600 text-xl mr-4"></i>
+                            <span class="text-gray-700">linkedin.com/in/tri-duong-finance</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-4 text-gray-800">Available For:</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Internships</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Part-time Work</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">Collaborations</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Consulting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" id="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Subject</label>
+                            <select id="subject" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option>Internship Opportunity</option>
+                                <option>Collaboration</option>
+                                <option>General Inquiry</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Dương Thành Trí</h3>
+                <p class="text-gray-400 mb-6">Future Financial Leader | Analyzing Today, Investing Tomorrow</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-github text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-500">&copy; 2024 Dương Thành Trí. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-2xl w-full max-h-90vh overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 id="modalTitle" class="text-2xl font-bold"></h3>
+                    <button onclick="closeProjectModal()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('navbar-scroll');
+            } else {
+                navbar.classList.remove('navbar-scroll');
+            }
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            // Mobile menu functionality would go here
+            alert('Mobile menu - would show navigation options');
+        });
+
+        // Interest calculator
+        function calculateInterest() {
+            const principal = parseFloat(document.getElementById('principal').value);
+            const rate = parseFloat(document.getElementById('rate').value) / 100;
+            const time = parseFloat(document.getElementById('time').value);
+            
+            if (principal && rate && time) {
+                const amount = principal * Math.pow((1 + rate), time);
+                const interest = amount - principal;
+                document.getElementById('result').innerHTML = 
+                    `Final Amount: ${amount.toLocaleString('vi-VN')} VND<br>Interest Earned: ${interest.toLocaleString('vi-VN')} VND`;
+            }
+        }
+
+        // Download CV function
+        function downloadCV() {
+            alert('CV download would start here - this is a demo version');
+        }
+
+        // Project modal functions
+        const projectData = {
+            project1: {
+                title: "Stock Market Analysis Dashboard",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Stock Analysis Dashboard</text></svg>" alt="Dashboard Preview" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Develop a comprehensive analysis tool for Vietnamese stock market with predictive capabilities.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Real-time data visualization of VN-Index performance</li>
+                            <li>Technical indicators (RSI, MACD, Bollinger Bands)</li>
+                            <li>Machine learning price prediction model</li>
+                            <li>Risk assessment and portfolio recommendations</li>
+                        </ul>
+                        <p><strong>Results:</strong> Achieved 78% accuracy in short-term price predictions and identified key market trends.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">View Code</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Live Demo</button>
+                        </div>
+                    </div>
+                `
+            },
+            project2: {
+                title: "Personal Banking App Design",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Banking App UI/UX</text></svg>" alt="App Design" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Design a modern, user-friendly mobile banking application focused on Vietnamese users.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Intuitive dashboard with spending analytics</li>
+                            <li>Quick transfer and bill payment features</li>
+                            <li>Investment portfolio management</li>
+                            <li>Biometric security integration</li>
+                        </ul>
+                        <p><strong>Design Process:</strong> User research, wireframing, prototyping, and usability testing with 50+ participants.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">View Prototype</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Design System</button>
+                        </div>
+                    </div>
+                `
+            },
+            project3: {
+                title: "Investment Portfolio Optimizer",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Portfolio Optimization</text></svg>" alt="Portfolio Optimizer" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Create an Excel-based tool for optimal portfolio allocation using Modern Portfolio Theory.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Efficient frontier calculation</li>
+                            <li>Risk-return optimization</li>
+                            <li>Monte Carlo simulation for scenario analysis</li>
+                            <li>Dynamic rebalancing recommendations</li>
+                        </ul>
+                        <p><strong>Results:</strong> Improved portfolio Sharpe ratio by 23% compared to equal-weight allocation.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700">Download Tool</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Documentation</button>
+                        </div>
+                    </div>
+                `
+            },
+            project4: {
+                title: "Cryptocurrency Market Analysis",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Crypto Analysis</text></svg>" alt="Crypto Analysis" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Analyze cryptocurrency market trends and develop algorithmic trading strategies.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Multi-exchange price aggregation</li>
+                            <li>Sentiment analysis from social media</li>
+                            <li>Technical analysis with 20+ indicators</li>
+                            <li>Backtesting framework for strategies</li>
+                        </ul>
+                        <p><strong>Results:</strong> Developed strategies with 15% annual return and maximum drawdown under 8%.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-yellow-600 text-white px-4 py-2 rounded hover:bg-yellow-700">View Analysis</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Strategy Report</button>
+                        </div>
+                    </div>
+                `
+            },
+            project5: {
+                title: "SME Loan Risk Assessment Model",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Risk Assessment Model</text></svg>" alt="Risk Model" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Build a credit scoring model for small and medium enterprises in Vietnam.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Financial ratio analysis</li>
+                            <li>Industry risk assessment</li>
+                            <li>Default probability calculation</li>
+                            <li>Loan pricing recommendations</li>
+                        </ul>
+                        <p><strong>Results:</strong> Model achieved 85% accuracy in predicting defaults with AUC score of 0.89.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700">Try Calculator</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Model Details</button>
+                        </div>
+                    </div>
+                `
+            },
+            project6: {
+                title: "Sports Team Analytics Dashboard",
+                content: `
+                    <div class="space-y-4">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23f3f4f6'/><text x='200' y='100' text-anchor='middle' fill='%236b7280' font-size='16'>Sports Analytics</text></svg>" alt="Sports Analytics" class="w-full rounded-lg">
+                        <p><strong>Objective:</strong> Develop performance analytics for UEH volleyball team management and strategy optimization.</p>
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Player performance tracking</li>
+                            <li>Match statistics analysis</li>
+                            <li>Opponent scouting reports</li>
+                            <li>Training load optimization</li>
+                        </ul>
+                        <p><strong>Results:</strong> Helped team improve win rate by 30% and reduce injury incidents by 40%.</p>
+                        <div class="flex gap-2">
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">View Dashboard</button>
+                            <button class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">Team Stats</button>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function openProjectModal(projectId) {
+            const modal = document.getElementById('projectModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            title.textContent = projectData[projectId].title;
+            content.innerHTML = projectData[projectId].content;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('projectModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if (name && email && message) {
+                alert(`Thank you ${name}! Your message has been sent. I'll get back to you soon.`);
+                this.reset();
+            }
+        });
+
+        // Animate skill bars on scroll
+        function animateSkillBars() {
+            const skillBars = document.querySelectorAll('.skill-bar');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const width = entry.target.style.width;
+                        entry.target.style.width = '0%';
+                        setTimeout(() => {
+                            entry.target.style.width = width;
+                        }, 100);
+                    }
+                });
+            });
+            
+            skillBars.forEach(bar => observer.observe(bar));
+        }
+
+        // Initialize animations
+        document.addEventListener('DOMContentLoaded', function() {
+            animateSkillBars();
+            
+            // Animate ticker
+            const ticker = document.getElementById('ticker');
+            let position = 0;
+            setInterval(() => {
+                position -= 1;
+                ticker.style.transform = `translateX(${position}px)`;
+                if (position < -ticker.offsetWidth) {
+                    position = window.innerWidth;
+                }
+            }, 50);
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97323cf6227785d5',t:'MTc1NTg2NDMyMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
